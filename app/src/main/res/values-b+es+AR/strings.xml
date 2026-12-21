@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recomplog</string>
+
+    <!-- Shared actions / chrome -->
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="cd_back">Atrás</string>
+    <string name="cd_copy">Copiar</string>
+    <string name="toast_copied">Copiado</string>
+    <string name="cd_open_menu">Abrir menú</string>
+
+    <!-- Chat thread (ui/chat) -->
+    <string name="chat_empty_title">Hilo vacío</string>
+    <string name="chat_empty_hint">Buscá un producto, indicá la cantidad y enviá. Sin comillas.</string>
+    <string name="chat_scale_label">Balanza</string>
+    <string name="chat_sleep_label">Sueño</string>
+    <string name="chat_cd_scale">Balanza %1$s</string>
+    <string name="chat_cd_sleep">Sueño %1$s</string>
+    <string name="chat_empty_sample">muestra vacía</string>
+    <string name="sync_unflushed">Sin sincronizar</string>
+    <string name="sync_edited">Editado desde el último envío</string>
+    <string name="sync_one_tick">Pendiente en la base de datos</string>
+    <string name="sync_flushed">Sincronizado</string>
+    <string name="sync_locked">Congelado</string>
+    <string name="sync_error">Error de verificación</string>
+
+    <!-- Shared edit-dialog field labels -->
+    <string name="field_name">Nombre</string>
+    <string name="field_date_ymd">Fecha (AAAA-MM-DD)</string>
+    <string name="field_time_hm">Hora (HH:MM)</string>
+    <string name="field_quantity">Cantidad</string>
+    <string name="field_unit">Unidad</string>
+    <string name="field_kind_hint">Tipo (alimento / suplemento)</string>
+    <string name="field_tags">Etiquetas (separadas por comas)</string>
+    <string name="field_ref_quantity">Cantidad de referencia</string>
+    <string name="field_ref_unit">Unidad de referencia</string>
+    <string name="field_classic_macros">Macros clásicos</string>
+    <string name="field_energy_kcal">Energía (kcal)</string>
+    <string name="field_protein_g">Proteína (g)</string>
+    <string name="field_carbohydrates_g">Carbohidratos (g)</string>
+    <string name="field_fat_g">Grasa (g)</string>
+    <string name="field_fiber_g">Fibra (g)</string>
+    <string name="field_sugars_g">Azúcares (g)</string>
+    <string name="field_weight_kg">Peso (kg)</string>
+    <string name="field_body_fat_pct">Grasa corporal (%)</string>
+    <string name="field_skeletal_muscle_pct">Músculo esquelético (%)</string>
+    <string name="field_visceral_fat_level">Nivel de grasa visceral</string>
+    <string name="field_resting_metabolism_kcal">Metabolismo basal (kcal)</string>
+    <string name="field_total_sleep_min">Sueño total (min)</string>
+    <string name="field_rem">REM</string>
+    <string name="field_deep">Sueño profundo</string>
+    <string name="field_awake">Despierto</string>
+    <string name="field_heart_rate">Frecuencia cardíaca</string>
+    <string name="field_hypopnea">Hipopnea</string>
+    <string name="field_respiratory_rate">Frecuencia respiratoria</string>
+    <string name="field_bedtime">Hora de acostarse</string>
+    <string name="field_wake_time">Hora de despertar</string>
+    <string name="field_time_in_bed">Tiempo en cama</string>
+    <string name="field_light_sleep">Sueño ligero</string>
+    <string name="field_sleep_efficiency">Eficiencia del sueño</string>
+    <string name="field_sleep_score">Puntaje de sueño</string>
+    <string name="field_quality">Calidad</string>
+    <string name="field_awakenings">Despertares</string>
+    <string name="field_notes">Notas</string>
+    <string name="checkbox_allow_midnight">Permitir medianoche (no recomendado)</string>
+    <string name="dialog_edit_consumption_title">Editar consumo</string>
+    <string name="dialog_edit_product_title">Editar producto</string>
+    <string name="dialog_edit_scale_title">Editar balanza</string>
+    <string name="dialog_edit_sleep_title">Editar sueño</string>
+
+    <!-- Shared composer-local validation (Composable-side only) -->
+    <string name="error_name_required">El nombre es obligatorio</string>
+    <string name="error_date_time_required">La fecha y la hora son obligatorias</string>
+    <string name="error_quantity_number">La cantidad debe ser un número</string>
+    <string name="error_unit_required">La unidad es obligatoria</string>
+    <string name="error_ref_quantity_number">La cantidad de referencia debe ser un número</string>
+    <string name="error_macros_number">Los macros deben ser números</string>
+    <string name="error_pick_food">Elegí un alimento de los resultados de búsqueda</string>
+    <string name="error_continue_failed">No se pudo continuar</string>
+    <string name="error_send_failed">No se pudo enviar</string>
+    <string name="error_save_product_failed">No se pudo guardar el producto</string>
+    <string name="error_update_failed">No se pudo actualizar</string>
+    <string name="error_delete_failed">No se pudo eliminar</string>
+
+    <!-- Composer bar (ui/composer) -->
+    <string name="mode_meal">Comida</string>
+    <string name="composer_product_label">Producto</string>
+    <string name="composer_search_placeholder">Buscar, sin comillas</string>
+    <string name="composer_qty_label">Cant.</string>
+    <string name="composer_time_chip">Hora</string>
+    <string name="composer_date_chip">Fecha</string>
+    <string name="composer_midnight_allowed">Medianoche permitida</string>
+    <string name="composer_updates_existing_scale">actualiza la balanza existente</string>
+    <string name="composer_updates_existing_sleep">actualiza el sueño existente</string>
+    <string name="composer_new_product_cd">Producto nuevo</string>
+    <string name="composer_product_search_cd">Búsqueda de producto</string>
+    <string name="composer_event_time_cd">Hora del evento</string>
+    <string name="composer_event_date_cd">Fecha del evento</string>
+    <string name="composer_send_cd">Enviar</string>
+    <string name="composer_product_chip_cd">Chip de producto %1$s</string>
+    <string name="composer_unit_chip_cd">Unidad %1$s</string>
+    <string name="composer_sleep_more">Más</string>
+    <string name="composer_sleep_less">Menos</string>
+    <string name="composer_sheet_cd">Hoja del compositor</string>
+
+    <!-- Event/time pickers -->
+    <string name="picker_next">Siguiente</string>
+    <string name="picker_date_cd">Selector de fecha</string>
+    <string name="picker_time_cd">Selector de hora</string>
+    <string name="picker_event_time_title">Hora del evento</string>
+
+    <!-- New product sheet -->
+    <string name="new_product_title">Producto nuevo</string>
+    <string name="new_product_cd">Hoja de producto nuevo</string>
+    <string name="new_product_save_cd">Guardar producto</string>
+    <string name="new_product_manual">Manual</string>
+    <string name="new_product_from_fdc">Desde referencia FDC</string>
+    <string name="new_product_search_fdc_label">Buscar referencia FDC</string>
+    <string name="new_product_search_fdc_hint">por ej. avena</string>
+    <string name="new_product_search_fdc_cd">Búsqueda FDC</string>
+    <string name="new_product_fdc_chip_cd">Chip FDC %1$s</string>
+    <string name="new_product_kind_label">Tipo</string>
+    <string name="new_product_name_cd">Nombre del producto</string>
+    <string name="product_kind_food">Alimento</string>
+    <string name="product_kind_supplement">Suplemento</string>
+
+    <!-- Sessions list -->
+    <string name="sessions_title">Sesiones</string>
+    <string name="sessions_new_cd">Sesión nueva</string>
+    <string name="sessions_empty_title">Todavía no hay sesiones</string>
+    <string name="sessions_empty_hint">Tocá + para crear un documento (UUID + zona horaria). Abrí una sesión para ver el hilo.</string>
+    <string name="sessions_entry_count_cd">Cantidad de entradas</string>
+    <string name="sessions_rename_cd">Renombrar</string>
+    <string name="sessions_new_dialog_title">Sesión nueva</string>
+    <string name="sessions_rename_dialog_title">Renombrar sesión</string>
+    <string name="sessions_create_button">Crear</string>
+    <string name="sessions_title_placeholder_new">Título (por defecto: la fecha de hoy)</string>
+    <string name="sessions_title_placeholder">Título</string>
+
+    <!-- Session detail -->
+    <string name="session_detail_default_title">Sesión</string>
+    <string name="session_title_frozen">%1$s · congelada</string>
+    <string name="session_title_not_synced">%1$s · sin sincronizar</string>
+    <string name="session_mode_cd">Modo %1$s</string>
+    <string name="session_menu_cd">Menú de la sesión</string>
+    <string name="session_info_menu_item">Información de la sesión</string>
+    <string name="session_mutable_until">editable hasta %1$s</string>
+    <string name="session_frozen_label">Congelada</string>
+    <string name="session_frozen_with_mutable">Congelada · era editable hasta %1$s</string>
+    <string name="session_continue_new">Continuar en una sesión nueva</string>
+    <string name="session_retry_flush">Reintentar envío</string>
+    <string name="session_empty_subtitle">Zona horaria %1$s · %2$s</string>
+    <string name="session_state_draft">borrador</string>
+    <string name="session_state_loaded">cargada</string>
+    <string name="session_state_stale">vencida (congelada)</string>
+    <string name="session_row_summary">%1$s · TZ %2$s</string>
+    <string name="session_row_summary_until">%1$s · TZ %2$s · hasta %3$s</string>
+
+    <!-- Session info / RCL view -->
+    <string name="session_info_title">Información de la sesión</string>
+    <string name="session_info_field_title">Título</string>
+    <string name="session_info_field_uuid">UUID</string>
+    <string name="session_info_field_tz">Zona horaria</string>
+    <string name="session_info_field_host">Base de datos</string>
+    <string name="session_info_field_first_loaded">Primera carga</string>
+    <string name="session_info_field_mutable_until">Editable hasta</string>
+    <string name="session_info_view_rcl_button">Ver RCL</string>
+    <string name="session_info_copy_uuid_cd">Copiar UUID</string>
+    <string name="rcl_title">RCL</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_retention_label">Eliminar sesiones congeladas después de (días)</string>
+    <string name="settings_retention_hint_standalone">Solo local; los datos ya enviados permanecen en este dispositivo. Por defecto 7.</string>
+    <string name="settings_danger_zone_title">Zona de peligro</string>
+    <string name="settings_wipe_button">Borrar todos los datos</string>
+    <string name="settings_wipe_hint">Elimina permanentemente todas las sesiones, productos y registros de este dispositivo. Exportá tus datos primero (ver Exportar) si querés conservar una copia.</string>
+    <string name="settings_wipe_dialog_title">¿Borrar todos los datos?</string>
+    <string name="settings_wipe_dialog_text">Esto no se puede deshacer. La app se reiniciará vacía.</string>
+    <string name="settings_wipe_confirm">Borrar</string>
+
+
+
+    <!-- Navigation drawer -->
+    <string name="drawer_sessions">Sesiones</string>
+    <string name="drawer_reports">Informes</string>
+    <string name="drawer_export">Exportar</string>
+    <string name="drawer_help">Ayuda</string>
+    <string name="drawer_settings">Configuración</string>
+
+    <!-- Help overlay: toggle + panel chrome (ui/help) -->
+    <string name="help_toggle_show_cd">Mostrar ayuda</string>
+    <string name="help_toggle_hide_cd">Ocultar ayuda</string>
+    <string name="help_panel_dismiss_cd">Descartar</string>
+
+    <!-- Help overlay: per-screen text -->
+    <string name="help_text_sessions">Cada sesión es un registro diario aparte. Tocá una para abrirla, el botón + para crear una nueva, o el lápiz para renombrarla.</string>
+    <string name="help_text_session_detail">Registrá comidas, pesajes y sueño como si mandaras mensajes de chat. Tocá un ícono de la barra superior para agregar una entrada, y mantené presionada cualquier entrada para editarla o corregirla.</string>
+    <string name="help_text_composer_meal">Buscá un producto o tocá + para crear uno, ingresá la cantidad y tocá enviar. Tocá el chip del reloj para cambiar la fecha/hora; las unidades no reconocidas aparecen como chips rápidos.</string>
+    <string name="help_text_composer_scale">Ingresá los campos de composición corporal que tengas a mano — ninguno es obligatorio. Tocá el chip del reloj para cambiar la fecha, y después enviá.</string>
+    <string name="help_text_composer_sleep">Ingresá los campos de sueño — las duraciones aceptan minutos, H:MM o 1h30m. Tocá \"más\" para hora de acostarse, hora de despertar y puntaje de sueño.</string>
+    <string name="help_text_session_info">Datos de la sesión: UUID, zona horaria y estado de guardado en la base de datos de la app. Tocá «Ver RCL» para ver el texto del registro sin procesar.</string>
+    <string name="help_text_rcl_view">El texto del registro sin procesar de esta sesión, tal como se guarda en la base de datos de la app. Tocá el ícono de copiar para copiarlo.</string>
+    <string name="help_text_reports_hub">Elegí un informe para ver los últimos 7 días. Los informes de nutrición resumen lo que registraste; Mediciones sigue métricas corporales como el peso.</string>
+    <string name="help_text_reports_daily">Una fila por día, con los totales de todo lo registrado ese día. Si aparece, el ícono de alerta en una fila abre sus notas de calidad de datos.</string>
+    <string name="help_text_reports_micros">Totales de micronutrientes por día. Usá el ícono de filtro para elegir qué vitaminas y minerales mostrar — las listas largas vienen recortadas por defecto.</string>
+    <string name="help_text_measurements">Mediciones corporales de los últimos 7 días. Cambiá entre Tarjetas, Tabla y Gráfico, y activá las medianas de 7 días para suavizar el ruido día a día.</string>
+    <string name="help_text_export">Elegí qué exportar, el formato y un rango de fechas, y tocá Exportar para mandarlo al panel para compartir del teléfono — desde ahí elegís adónde va (Drive, mail, Archivos, etc.).</string>
+    <string name="help_text_new_product_manual">Ingresá el nombre del producto y, opcionalmente, su tipo, etiquetas, cantidad/unidad de referencia y macros, y después tocá Guardar.</string>
+    <string name="help_text_new_product_fdc">Buscá en la base de datos FoodData Central del USDA y tocá una coincidencia para completar su nombre y datos nutricionales, y después tocá Guardar.</string>
+
+    <!-- Help screen (drawer destination) -->
+    <string name="help_screen_title">Ayuda</string>
+    <string name="help_screen_intro">recomplog registra lo que comés, tus pesajes y tu sueño como un chat continuo, y después lo convierte en informes. Activá los paneles de ayuda acá abajo, o tocá el ? en la barra de cualquier pantalla para ver consejos sobre esa pantalla.</string>
+    <string name="help_screen_global_toggle_title">Mostrar paneles de ayuda</string>
+    <string name="help_screen_global_toggle_desc">Muestra un panel de ayuda por defecto en cada pantalla. Igual podés ocultarlo en una pantalla puntual con su propio botón ?.</string>
+    <string name="help_screen_topic_sessions_title">Sesiones</string>
+    <string name="help_screen_topic_sessions_desc">Cada sesión es un registro diario aparte. Creá una para un día nuevo o segui con una que ya tenés abierta.</string>
+    <string name="help_screen_topic_chat_title">Registro por chat</string>
+    <string name="help_screen_topic_chat_desc">Agregá comidas, pesajes y sueño como si mandaras mensajes de chat. Mantené presionada una entrada para editarla o corregirla.</string>
+    <string name="help_screen_topic_reports_title">Informes</string>
+    <string name="help_screen_topic_reports_desc">Mirá totales de 7 días de nutrición y mediciones corporales, armados con lo que fuiste registrando.</string>
+    <string name="help_screen_topic_export_title">Exportar</string>
+    <string name="help_screen_topic_export_desc">Guardá tu registro como archivo para compartir o respaldar fuera de la app.</string>
+
+    <!-- Reports hub -->
+    <string name="reports_title">Informes</string>
+    <string name="reports_group_nutrition">Nutrición</string>
+    <string name="reports_group_body">Cuerpo</string>
+    <string name="reports_entry_macros_label">Macronutrientes</string>
+    <string name="reports_entry_macros_subtitle">Calorías, proteínas, carbohidratos, grasas — últimos 7 días</string>
+    <string name="reports_entry_extended_label">Macros extendidos</string>
+    <string name="reports_entry_extended_subtitle">Grasas sat./trans, AGM/AGP, colesterol — últimos 7 días</string>
+    <string name="reports_entry_micros_label">Micronutrientes</string>
+    <string name="reports_entry_micros_subtitle">Vitaminas y minerales — últimos 7 días</string>
+    <string name="reports_entry_measurements_label">Mediciones</string>
+    <string name="reports_entry_measurements_subtitle">Peso, grasa corporal, músculo — últimos 7 días</string>
+    <string name="reports_no_days">No hay días en el rango</string>
+    <string name="reports_unexpected_result">Resultado inesperado</string>
+    <string name="report_share_cd">Compartir informe</string>
+    <string name="report_share_chooser_title">Compartir informe</string>
+
+    <!-- Measurements screen -->
+    <string name="measurements_title">Mediciones</string>
+    <string name="measurements_metric_label">Métrica</string>
+    <string name="measurements_median_chip">Medianas de 7 días</string>
+    <string name="measurements_trend_hint">La tendencia usa valores diarios, no medianas</string>
+    <string name="measurements_no_data">No hay mediciones en el rango</string>
+    <string name="measurements_not_enough_trend">No hay suficientes datos para una tendencia</string>
+    <string name="measurements_plot_cd">Gráfico de %1$s: %2$d puntos, rango %3$s–%4$s%5$s</string>
+    <string name="measurements_col_date">Fecha</string>
+    <string name="measurements_col_weight_short">Peso</string>
+    <string name="measurements_col_bf_short">%GC</string>
+    <string name="measurements_col_muscle_short">%Mú</string>
+    <string name="measurements_col_visceral_short">Visc</string>
+    <string name="measurements_col_rmr_short">TMB</string>
+    <string name="measurements_col_n">N</string>
+    <string name="measurements_metric_weight">Peso</string>
+    <string name="measurements_metric_bodyfat">Grasa corporal</string>
+    <string name="measurements_metric_muscle">Músculo esquelético</string>
+    <string name="measurements_metric_visceral">Grasa visceral</string>
+    <string name="measurements_metric_rmr">Metabolismo en reposo</string>
+    <string name="measurements_median_n">n=%1$d</string>
+    <string name="display_mode_cards">Tarjetas</string>
+    <string name="display_mode_table">Tabla</string>
+    <string name="display_mode_plot">Gráfico</string>
+
+    <!-- Micro daily report -->
+    <string name="micro_filter_cd">Filtrar micronutrientes</string>
+    <string name="micro_showing_count">Mostrando %1$d de %2$d micronutrientes</string>
+    <string name="micro_clear_button">Limpiar</string>
+    <string name="micro_no_data_logged">No hay datos registrados</string>
+    <string name="micro_none_selected_logged">Ninguno de los micronutrientes seleccionados se registró este día</string>
+    <string name="micro_select_all">Seleccionar todo</string>
+    <string name="micro_apply">Aplicar</string>
+
+    <!-- Nutrition daily report: macro column labels -->
+    <string name="macro_calories">Calorías</string>
+    <string name="macro_protein">Proteínas</string>
+    <string name="macro_carbs">Carbohidratos</string>
+    <string name="macro_fat">Grasas</string>
+    <string name="macro_fiber">Fibra</string>
+    <string name="macro_sugars">Azúcares</string>
+    <string name="macro_saturated_fat">Grasas saturadas</string>
+    <string name="macro_trans_fat">Grasas trans</string>
+    <string name="macro_monounsaturated_fat">Grasas monoinsaturadas</string>
+    <string name="macro_polyunsaturated_fat">Grasas poliinsaturadas</string>
+    <string name="macro_cholesterol">Colesterol</string>
+    <string name="macro_added_sugars">Azúcares añadidos</string>
+
+    <!-- Day card (shared by reports) -->
+    <plurals name="day_card_item_count">
+        <item quantity="one">%1$d ítem</item>
+        <item quantity="other">%1$d ítems</item>
+    </plurals>
+    <string name="day_card_quality_issues_cd">Problemas de calidad de datos</string>
+    <string name="day_card_quality_dialog_title">Calidad de datos — %1$s</string>
+
+    <!-- Issue descriptions (report/nutrition-daily data-quality tags) -->
+    <string name="issue_no_nutrition">Uno o más artículos registrados no tienen datos nutricionales disponibles.</string>
+    <string name="issue_incomplete_macros">A algunos artículos registrados les falta uno o más valores de macronutrientes.</string>
+    <string name="issue_incomplete_extended_macros">A algunos artículos registrados les falta uno o más valores de macros extendidos (grasas saturadas/trans, AGM/AGP, colesterol o azúcares añadidos).</string>
+    <string name="issue_composition_residual">El desglose de macros extendidos no coincide del todo con las grasas/carbohidratos registrados del artículo.</string>
+    <string name="issue_unit_mismatch">La unidad de una cantidad registrada no coincide con la unidad del catálogo del producto, por lo que los totales pueden ser incorrectos.</string>
+    <string name="issue_invalid_scale">Una cantidad registrada usa una escala poco plausible, por lo que los totales pueden ser incorrectos.</string>
+    <string name="issue_no_micronutrients">Uno o más artículos registrados no tienen datos de micronutrientes disponibles.</string>
+    <string name="issue_legacy_micro_units">Algunas cantidades de micronutrientes se registraron en unidades antiguas y pueden no convertirse correctamente.</string>
+    <string name="issue_micro_unit_mismatch">La unidad de una cantidad de micronutriente registrada no coincide con la unidad del catálogo.</string>
+
+    <!-- Export (standalone only) -->
+    <string name="export_title">Exportar</string>
+    <string name="export_intro">Registro de comidas, de cuerpo, o un informe calculado (nutrición / mediciones), como CSV / planilla / texto. Se genera una sola vez — no hay forma de volver a importar un archivo a la app.</string>
+    <string name="export_kind_label">Qué</string>
+    <string name="export_kind_log">Registro</string>
+    <string name="export_kind_report">Informe</string>
+    <string name="export_log_label">Registro</string>
+    <string name="export_log_food">Comidas</string>
+    <string name="export_log_body">Cuerpo</string>
+    <string name="export_report_label">Informe</string>
+    <string name="export_report_macros">Macros</string>
+    <string name="export_report_extended">Macros extendidos</string>
+    <string name="export_report_micros">Micros</string>
+    <string name="export_report_measurements">Mediciones</string>
+    <string name="export_format_label">Formato</string>
+    <string name="export_format_csv">CSV</string>
+    <string name="export_format_tsv">Planilla</string>
+    <string name="export_format_text">Texto</string>
+    <string name="export_range_label">Rango</string>
+    <string name="export_range_previous_week">Semana anterior</string>
+    <string name="export_range_two_weeks">Dos semanas</string>
+    <string name="export_range_month">Mes</string>
+    <string name="export_range_custom">Personalizado</string>
+    <string name="export_days_label">Días</string>
+    <string name="export_button">Exportar</string>
+    <string name="export_button_running">Exportando…</string>
+    <string name="export_share_chooser_title">Exportar %1$s</string>
+
+    <!-- Standalone first-run catalog import banner -->
+    <string name="import_banner_setting_up">Preparando el catálogo local de comidas y ejercicios…</string>
+    <string name="import_banner_failed">Error al preparar el catálogo: %1$s</string>
+</resources>

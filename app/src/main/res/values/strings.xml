@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recomplog</string>
+
+    <!-- Shared actions / chrome -->
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_retry">Retry</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_copy">Copy</string>
+    <string name="toast_copied">Copied</string>
+    <string name="cd_open_menu">Open menu</string>
+
+    <!-- Chat thread (ui/chat) -->
+    <string name="chat_empty_title">Empty thread</string>
+    <string name="chat_empty_hint">Search a product, set quantity, Send. No quote characters.</string>
+    <string name="chat_scale_label">Scale</string>
+    <string name="chat_sleep_label">Sleep</string>
+    <string name="chat_cd_scale">Scale %1$s</string>
+    <string name="chat_cd_sleep">Sleep %1$s</string>
+    <string name="chat_empty_sample">empty sample</string>
+    <string name="sync_unflushed">Unflushed</string>
+    <string name="sync_edited">Edited since last flush</string>
+    <string name="sync_one_tick">Pending in database</string>
+    <string name="sync_flushed">Synced</string>
+    <string name="sync_locked">Frozen</string>
+    <string name="sync_error">Check error</string>
+
+    <!-- Shared edit-dialog field labels -->
+    <string name="field_name">Name</string>
+    <string name="field_date_ymd">Date (YYYY-MM-DD)</string>
+    <string name="field_time_hm">Time (HH:MM)</string>
+    <string name="field_quantity">Quantity</string>
+    <string name="field_unit">Unit</string>
+    <string name="field_kind_hint">Kind (food / supplement)</string>
+    <string name="field_tags">Tags (comma-separated)</string>
+    <string name="field_ref_quantity">Ref quantity</string>
+    <string name="field_ref_unit">Ref unit</string>
+    <string name="field_classic_macros">Classic macros</string>
+    <string name="field_energy_kcal">Energy (kcal)</string>
+    <string name="field_protein_g">Protein (g)</string>
+    <string name="field_carbohydrates_g">Carbohydrates (g)</string>
+    <string name="field_fat_g">Fat (g)</string>
+    <string name="field_fiber_g">Fiber (g)</string>
+    <string name="field_sugars_g">Sugars (g)</string>
+    <string name="field_weight_kg">Weight (kg)</string>
+    <string name="field_body_fat_pct">Body fat (%)</string>
+    <string name="field_skeletal_muscle_pct">Skeletal muscle (%)</string>
+    <string name="field_visceral_fat_level">Visceral fat level</string>
+    <string name="field_resting_metabolism_kcal">Resting metabolism (kcal)</string>
+    <string name="field_total_sleep_min">Total sleep (min)</string>
+    <string name="field_rem">REM</string>
+    <string name="field_deep">Deep sleep</string>
+    <string name="field_awake">Awake</string>
+    <string name="field_heart_rate">Heart rate</string>
+    <string name="field_hypopnea">Hypopnea</string>
+    <string name="field_respiratory_rate">Respiratory rate</string>
+    <string name="field_bedtime">Bedtime</string>
+    <string name="field_wake_time">Wake time</string>
+    <string name="field_time_in_bed">Time in bed</string>
+    <string name="field_light_sleep">Light sleep</string>
+    <string name="field_sleep_efficiency">Sleep efficiency</string>
+    <string name="field_sleep_score">Sleep score</string>
+    <string name="field_quality">Quality</string>
+    <string name="field_awakenings">Awakenings</string>
+    <string name="field_notes">Notes</string>
+    <string name="checkbox_allow_midnight">Allow midnight (discouraged)</string>
+    <string name="dialog_edit_consumption_title">Edit consumption</string>
+    <string name="dialog_edit_product_title">Edit product</string>
+    <string name="dialog_edit_scale_title">Edit scale</string>
+    <string name="dialog_edit_sleep_title">Edit sleep</string>
+
+    <!-- Shared composer-local validation (Composable-side only) -->
+    <string name="error_name_required">Name is required</string>
+    <string name="error_date_time_required">Date and time are required</string>
+    <string name="error_quantity_number">Quantity must be a number</string>
+    <string name="error_unit_required">Unit is required</string>
+    <string name="error_ref_quantity_number">Ref quantity must be a number</string>
+    <string name="error_macros_number">Macros must be numbers</string>
+    <string name="error_pick_food">Pick a food from the search results</string>
+    <string name="error_continue_failed">Continue failed</string>
+    <string name="error_send_failed">Send failed</string>
+    <string name="error_save_product_failed">Save product failed</string>
+    <string name="error_update_failed">Update failed</string>
+    <string name="error_delete_failed">Delete failed</string>
+
+    <!-- Composer bar (ui/composer) -->
+    <string name="mode_meal">Meal</string>
+    <string name="composer_product_label">Product</string>
+    <string name="composer_search_placeholder">Search, no quotes</string>
+    <string name="composer_qty_label">Qty</string>
+    <string name="composer_time_chip">Time</string>
+    <string name="composer_date_chip">Date</string>
+    <string name="composer_midnight_allowed">Midnight allowed</string>
+    <string name="composer_updates_existing_scale">updates existing scale</string>
+    <string name="composer_updates_existing_sleep">updates existing sleep</string>
+    <string name="composer_new_product_cd">New product</string>
+    <string name="composer_product_search_cd">Product search</string>
+    <string name="composer_event_time_cd">Event time</string>
+    <string name="composer_event_date_cd">Event date</string>
+    <string name="composer_send_cd">Send</string>
+    <string name="composer_product_chip_cd">Product chip %1$s</string>
+    <string name="composer_unit_chip_cd">Unit %1$s</string>
+    <string name="composer_sleep_more">More</string>
+    <string name="composer_sleep_less">Less</string>
+    <string name="composer_sheet_cd">Composer sheet</string>
+
+    <!-- Event/time pickers -->
+    <string name="picker_next">Next</string>
+    <string name="picker_date_cd">Date picker</string>
+    <string name="picker_time_cd">Time picker</string>
+    <string name="picker_event_time_title">Event time</string>
+
+    <!-- New product sheet -->
+    <string name="new_product_title">New product</string>
+    <string name="new_product_cd">New product sheet</string>
+    <string name="new_product_save_cd">Save product</string>
+    <string name="new_product_manual">Manual</string>
+    <string name="new_product_from_fdc">From FDC reference</string>
+    <string name="new_product_search_fdc_label">Search FDC reference</string>
+    <string name="new_product_search_fdc_hint">e.g. oats</string>
+    <string name="new_product_search_fdc_cd">FDC search</string>
+    <string name="new_product_fdc_chip_cd">FDC chip %1$s</string>
+    <string name="new_product_kind_label">Kind</string>
+    <string name="new_product_name_cd">Product name</string>
+    <string name="product_kind_food">Food</string>
+    <string name="product_kind_supplement">Supplement</string>
+
+    <!-- Sessions list -->
+    <string name="sessions_title">Sessions</string>
+    <string name="sessions_new_cd">New session</string>
+    <string name="sessions_empty_title">No sessions yet</string>
+    <string name="sessions_empty_hint">Tap + to create a document (UUID + TZ). Open a session to see the thread.</string>
+    <string name="sessions_entry_count_cd">Entry count</string>
+    <string name="sessions_rename_cd">Rename</string>
+    <string name="sessions_new_dialog_title">New session</string>
+    <string name="sessions_rename_dialog_title">Rename session</string>
+    <string name="sessions_create_button">Create</string>
+    <string name="sessions_title_placeholder_new">Title (default: today\'s date)</string>
+    <string name="sessions_title_placeholder">Title</string>
+
+    <!-- Session detail -->
+    <string name="session_detail_default_title">Session</string>
+    <string name="session_title_frozen">%1$s · frozen</string>
+    <string name="session_title_not_synced">%1$s · not synced</string>
+    <string name="session_mode_cd">Mode %1$s</string>
+    <string name="session_menu_cd">Session menu</string>
+    <string name="session_info_menu_item">Session info</string>
+    <string name="session_mutable_until">mutable until %1$s</string>
+    <string name="session_frozen_label">Frozen</string>
+    <string name="session_frozen_with_mutable">Frozen · mutable until was %1$s</string>
+    <string name="session_continue_new">Continue in new session</string>
+    <string name="session_retry_flush">Retry flush</string>
+    <string name="session_empty_subtitle">TZ %1$s · %2$s</string>
+    <string name="session_state_draft">draft</string>
+    <string name="session_state_loaded">loaded</string>
+    <string name="session_state_stale">stale (frozen)</string>
+    <string name="session_row_summary">%1$s · TZ %2$s</string>
+    <string name="session_row_summary_until">%1$s · TZ %2$s · until %3$s</string>
+
+    <!-- Session info / RCL view -->
+    <string name="session_info_title">Session info</string>
+    <string name="session_info_field_title">Title</string>
+    <string name="session_info_field_uuid">UUID</string>
+    <string name="session_info_field_tz">TZ</string>
+    <string name="session_info_field_host">Database</string>
+    <string name="session_info_field_first_loaded">First loaded</string>
+    <string name="session_info_field_mutable_until">Mutable until</string>
+    <string name="session_info_view_rcl_button">View RCL</string>
+    <string name="session_info_copy_uuid_cd">Copy UUID</string>
+    <string name="rcl_title">RCL</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_retention_label">Remove frozen sessions after (days)</string>
+    <string name="settings_retention_hint_standalone">Local only; flushed data stays on this device. Default 7.</string>
+    <string name="settings_danger_zone_title">Danger zone</string>
+    <string name="settings_wipe_button">Wipe all data</string>
+    <string name="settings_wipe_hint">Permanently deletes every session, product, and log entry on this device. Export your data first (see Export) if you want to keep a copy.</string>
+    <string name="settings_wipe_dialog_title">Wipe all data?</string>
+    <string name="settings_wipe_dialog_text">This cannot be undone. The app will restart empty.</string>
+    <string name="settings_wipe_confirm">Wipe</string>
+
+
+
+    <!-- Navigation drawer -->
+    <string name="drawer_sessions">Sessions</string>
+    <string name="drawer_reports">Reports</string>
+    <string name="drawer_export">Export</string>
+    <string name="drawer_help">Help</string>
+    <string name="drawer_settings">Settings</string>
+
+    <!-- Help overlay: toggle + panel chrome (ui/help) -->
+    <string name="help_toggle_show_cd">Show help</string>
+    <string name="help_toggle_hide_cd">Hide help</string>
+    <string name="help_panel_dismiss_cd">Dismiss</string>
+
+    <!-- Help overlay: per-screen text -->
+    <string name="help_text_sessions">Each session is a separate day-to-day log. Tap one to open it, the + button to start a new one, or the pencil to rename it.</string>
+    <string name="help_text_session_detail">Log meals, weigh-ins, and sleep like sending chat messages. Tap an icon in the top bar to add an entry, and long-press any entry to edit or fix it.</string>
+    <string name="help_text_composer_meal">Search for a product or tap + to create one, enter the quantity, and tap send. Tap the clock chip to change the date/time; unrecognized units show as quick chips.</string>
+    <string name="help_text_composer_scale">Enter any body-composition fields you have on hand — none are required. Tap the clock chip to change the date, then send.</string>
+    <string name="help_text_composer_sleep">Enter sleep fields — durations accept minutes, H:MM, or 1h30m. Tap \"more\" for bedtime, wake time, and sleep score.</string>
+    <string name="help_text_session_info">Session details: UUID, timezone, and save state in the app’s database. Tap “View RCL” to see the raw log text for this session.</string>
+    <string name="help_text_rcl_view">The raw log text for this session, exactly as it is saved to the app’s database. Tap the copy icon to copy it.</string>
+    <string name="help_text_reports_hub">Pick a report to see the last 7 days. Nutrition reports summarize what you\'ve logged; Measurements tracks body metrics like weight.</string>
+    <string name="help_text_reports_daily">One row per day, totals from everything logged that day. A warning icon on a row, if shown, opens its data-quality notes.</string>
+    <string name="help_text_reports_micros">Micronutrient totals per day. Use the filter icon to pick which vitamins and minerals to show — long lists are trimmed by default.</string>
+    <string name="help_text_measurements">Body measurements over the last 7 days. Switch between Cards, Table, and Plot, and toggle 7-day medians to smooth out day-to-day noise.</string>
+    <string name="help_text_export">Choose what to export, its format, and a date range, then tap Export to hand it to your phone\'s share sheet — pick where it goes from there (Drive, email, Files, etc.).</string>
+    <string name="help_text_new_product_manual">Enter the product name and, optionally, its kind, tags, reference quantity/unit, and macros yourself, then tap Save.</string>
+    <string name="help_text_new_product_fdc">Search the USDA FoodData Central database and tap a match to fill in its name and nutrition data, then tap Save.</string>
+
+    <!-- Help screen (drawer destination) -->
+    <string name="help_screen_title">Help</string>
+    <string name="help_screen_intro">recomplog logs what you eat, weigh-ins, and sleep as a running chat, then turns it into reports. Turn on help overlays below, or tap the ? in any screen\'s toolbar to see tips for that screen.</string>
+    <string name="help_screen_global_toggle_title">Show help overlays</string>
+    <string name="help_screen_global_toggle_desc">Shows a help panel by default on every screen. You can still hide it on an individual screen with its own ? button.</string>
+    <string name="help_screen_topic_sessions_title">Sessions</string>
+    <string name="help_screen_topic_sessions_desc">Each session is a separate day-to-day log. Create one for a new day or continue an open one.</string>
+    <string name="help_screen_topic_chat_title">Chat logging</string>
+    <string name="help_screen_topic_chat_desc">Add meals, scale weigh-ins, and sleep like sending chat messages. Long-press an entry to edit or fix it.</string>
+    <string name="help_screen_topic_reports_title">Reports</string>
+    <string name="help_screen_topic_reports_desc">See 7-day totals for nutrition and body measurements, built from what you\'ve logged.</string>
+    <string name="help_screen_topic_export_title">Export</string>
+    <string name="help_screen_topic_export_desc">Save your log as a file to share or back up outside the app.</string>
+
+    <!-- Reports hub -->
+    <string name="reports_title">Reports</string>
+    <string name="reports_group_nutrition">Nutrition</string>
+    <string name="reports_group_body">Body</string>
+    <string name="reports_entry_macros_label">Macronutrients</string>
+    <string name="reports_entry_macros_subtitle">Calories, protein, carbs, fat — last 7 days</string>
+    <string name="reports_entry_extended_label">Extended macros</string>
+    <string name="reports_entry_extended_subtitle">Sat/trans fat, MUFA/PUFA, cholesterol — last 7 days</string>
+    <string name="reports_entry_micros_label">Micronutrients</string>
+    <string name="reports_entry_micros_subtitle">Vitamins and minerals — last 7 days</string>
+    <string name="reports_entry_measurements_label">Measurements</string>
+    <string name="reports_entry_measurements_subtitle">Weight, body fat, muscle — last 7 days</string>
+    <string name="reports_no_days">No days in range</string>
+    <string name="reports_unexpected_result">Unexpected fetch result</string>
+    <string name="report_share_cd">Share report</string>
+    <string name="report_share_chooser_title">Share report</string>
+
+    <!-- Measurements screen -->
+    <string name="measurements_title">Measurements</string>
+    <string name="measurements_metric_label">Metric</string>
+    <string name="measurements_median_chip">7-day medians</string>
+    <string name="measurements_trend_hint">Trend uses daily values, not medians</string>
+    <string name="measurements_no_data">No measurements in range</string>
+    <string name="measurements_not_enough_trend">Not enough data for a trend</string>
+    <string name="measurements_plot_cd">%1$s plot: %2$d points, range %3$s–%4$s%5$s</string>
+    <string name="measurements_col_date">Date</string>
+    <string name="measurements_col_weight_short">Wt</string>
+    <string name="measurements_col_bf_short">BF%</string>
+    <string name="measurements_col_muscle_short">Musc%</string>
+    <string name="measurements_col_visceral_short">Visc</string>
+    <string name="measurements_col_rmr_short">RMR</string>
+    <string name="measurements_col_n">N</string>
+    <string name="measurements_metric_weight">Weight</string>
+    <string name="measurements_metric_bodyfat">Body fat</string>
+    <string name="measurements_metric_muscle">Skeletal muscle</string>
+    <string name="measurements_metric_visceral">Visceral fat</string>
+    <string name="measurements_metric_rmr">Resting metabolism</string>
+    <string name="measurements_median_n">n=%1$d</string>
+    <string name="display_mode_cards">Cards</string>
+    <string name="display_mode_table">Table</string>
+    <string name="display_mode_plot">Plot</string>
+
+    <!-- Micro daily report -->
+    <string name="micro_filter_cd">Filter micronutrients</string>
+    <string name="micro_showing_count">Showing %1$d of %2$d micronutrients</string>
+    <string name="micro_clear_button">Clear</string>
+    <string name="micro_no_data_logged">No data logged</string>
+    <string name="micro_none_selected_logged">None of the selected micronutrients were logged this day</string>
+    <string name="micro_select_all">Select all</string>
+    <string name="micro_apply">Apply</string>
+
+    <!-- Nutrition daily report: macro column labels -->
+    <string name="macro_calories">Calories</string>
+    <string name="macro_protein">Protein</string>
+    <string name="macro_carbs">Carbs</string>
+    <string name="macro_fat">Fat</string>
+    <string name="macro_fiber">Fiber</string>
+    <string name="macro_sugars">Sugars</string>
+    <string name="macro_saturated_fat">Saturated fat</string>
+    <string name="macro_trans_fat">Trans fat</string>
+    <string name="macro_monounsaturated_fat">Monounsaturated fat</string>
+    <string name="macro_polyunsaturated_fat">Polyunsaturated fat</string>
+    <string name="macro_cholesterol">Cholesterol</string>
+    <string name="macro_added_sugars">Added sugars</string>
+
+    <!-- Day card (shared by reports) -->
+    <plurals name="day_card_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <string name="day_card_quality_issues_cd">Data quality issues</string>
+    <string name="day_card_quality_dialog_title">Data quality — %1$s</string>
+
+    <!-- Issue descriptions (report/nutrition-daily data-quality tags) -->
+    <string name="issue_no_nutrition">One or more logged items have no nutrition data on file.</string>
+    <string name="issue_incomplete_macros">Some logged items are missing one or more macronutrient values.</string>
+    <string name="issue_incomplete_extended_macros">Some logged items are missing one or more extended macro values (saturated/trans fat, MUFA/PUFA, cholesterol, or added sugars).</string>
+    <string name="issue_composition_residual">The extended macro breakdown doesn\'t fully add up to the item\'s logged fat/carbs.</string>
+    <string name="issue_unit_mismatch">A logged quantity\'s unit doesn\'t match the product\'s catalog unit, so totals may be off.</string>
+    <string name="issue_invalid_scale">A logged quantity uses an implausible scale, so totals may be off.</string>
+    <string name="issue_no_micronutrients">One or more logged items have no micronutrient data on file.</string>
+    <string name="issue_legacy_micro_units">Some micronutrient amounts were logged in outdated units and may not convert cleanly.</string>
+    <string name="issue_micro_unit_mismatch">A logged micronutrient amount\'s unit doesn\'t match the catalog unit.</string>
+
+    <!-- Export (standalone only) -->
+    <string name="export_title">Export</string>
+    <string name="export_intro">Food log, body log, or a computed report (nutrition / measurements), as CSV / spreadsheet / text. Fire-and-forget — there is no way to import a file back into the app.</string>
+    <string name="export_kind_label">What</string>
+    <string name="export_kind_log">Log</string>
+    <string name="export_kind_report">Report</string>
+    <string name="export_log_label">Log</string>
+    <string name="export_log_food">Food</string>
+    <string name="export_log_body">Body</string>
+    <string name="export_report_label">Report</string>
+    <string name="export_report_macros">Macros</string>
+    <string name="export_report_extended">Extended macros</string>
+    <string name="export_report_micros">Micros</string>
+    <string name="export_report_measurements">Measurements</string>
+    <string name="export_format_label">Format</string>
+    <string name="export_format_csv">CSV</string>
+    <string name="export_format_tsv">Spreadsheet</string>
+    <string name="export_format_text">Text</string>
+    <string name="export_range_label">Range</string>
+    <string name="export_range_previous_week">Previous week</string>
+    <string name="export_range_two_weeks">Two weeks</string>
+    <string name="export_range_month">Month</string>
+    <string name="export_range_custom">Custom</string>
+    <string name="export_days_label">Days</string>
+    <string name="export_button">Export</string>
+    <string name="export_button_running">Exporting…</string>
+    <string name="export_share_chooser_title">Export %1$s</string>
+
+    <!-- Standalone first-run catalog import banner -->
+    <string name="import_banner_setting_up">Setting up local food &amp; exercise catalog…</string>
+    <string name="import_banner_failed">Catalog setup failed: %1$s</string>
+</resources>

@@ -1,0 +1,18 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{kt,kts}]
+indent_style = space
+indent_size = 4
+max_line_length = 130
+# Pre-existing test files don't all follow 1:1 file/class naming; not enforced here.
+ktlint_standard_filename = disabled
+# @Composable functions are PascalCase throughout this codebase (standard Compose convention).
+ktlint_function_naming_ignore_when_annotated_with = Composable
+# `object Routes { const val Foo = "..." }`-style PascalCase route constants predate ktlint here.
+ktlint_standard_property-naming = disabled

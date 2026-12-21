@@ -1,0 +1,7 @@
+UUID 550e8400-e29b-41d4-a716-446655440000
+TZ -03
+
+Product:
+  "Store Hummus":
+    from_foundation: 321358
+    tags: lunch

@@ -1,0 +1,29 @@
+UUID 550e8400-e29b-41d4-a716-446655440000
+TZ -03
+
+Product:
+  "Morixe Instant Oats":
+    kind: food
+    tags: breakfast, bulk
+    ref: 100 g
+    Macro:
+      energy_kcal: 389
+      protein_g: 13.5
+      carbohydrates_g: 67
+      fat_g: 7
+      fiber_g: 10
+      sugars_g: 1
+
+Consumption:
+  2026-07-31:
+    13:00:
+      "Morixe Instant Oats" 80 g
+
+Scale:
+  2026-07-31:
+    weight_kg: 76.2
+    body_fat_pct: 15.1
+
+Sleep:
+  2026-07-31:
+    total_sleep: 7h 30m

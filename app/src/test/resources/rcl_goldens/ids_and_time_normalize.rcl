@@ -1,0 +1,15 @@
+UUID 550e8400-e29b-41d4-a716-446655440000
+TZ +00
+
+Product:
+  id 42 "Whey":
+    kind: supplement
+
+Consumption:
+  2026-07-31:
+    20:00:
+      "Yogurt" 200 g
+  2026-08-01:
+    09:05:
+      "Banana" 1 unit
+      id 42 "Whey" 30.5 g
