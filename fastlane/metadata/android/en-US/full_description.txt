@@ -1,0 +1,19 @@
+<p>Recomplog is an offline log for what you eat, your scale readings and your sleep, with daily nutrition and body-measurement reports.</p>
+
+<p>Each logging session is a chat-like thread. Meals, scale readings and sleep go in through a composer, and the app keeps the session as a plain-text document that an embedded engine checks and stores in a SQLite database on the phone.</p>
+
+<p><b>Features</b></p>
+<ul>
+<li>Meal, scale and sleep composer with product search and unit autofill</li>
+<li>Editable entries, kept as readable plain text</li>
+<li>Bundled USDA FoodData Central reference foods, in English and Spanish, to start your own products from</li>
+<li>Daily macronutrient, extended and micronutrient reports</li>
+<li>Measurement trends and medians</li>
+<li>Export food and body logs and reports as CSV, TSV or text, or share them</li>
+<li>English and Spanish (Argentina)</li>
+</ul>
+
+<p><b>Privacy</b></p>
+<p>Nothing leaves your device: the app has no network permission, no ads and no tracking. You choose what to export or share.</p>
+
+<p>Reference food data: USDA FoodData Central (public domain, CC0). Nutrient codes and names: FAO/INFOODS tagnames.</p>

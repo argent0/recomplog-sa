@@ -1,0 +1,7 @@
+Primera versión.
+
+• Registro offline de comidas, mediciones de balanza y sueño
+• Informes diarios de nutrición y de medidas
+• Alimentos de referencia de USDA FoodData Central
+• Exportación a CSV, TSV y texto
+• Inglés y castellano (Argentina)

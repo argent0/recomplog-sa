@@ -1,0 +1,38 @@
+Categories:
+  - Diet
+  - Health Manager
+  - Sports & Health
+License: MIT
+AuthorName: argent0
+SourceCode: https://github.com/argent0/recomplog-sa
+IssueTracker: https://github.com/argent0/recomplog-sa/issues
+Changelog: https://github.com/argent0/recomplog-sa/releases
+
+AutoName: Recomplog
+
+RepoType: git
+Repo: https://github.com/argent0/recomplog-sa.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: v0.1.0
+    subdir: app
+    submodules: true
+    sudo:
+      - apt-get update
+      - apt-get install -y --no-install-recommends build-essential
+    gradle:
+      - yes
+    prebuild:
+      - curl --proto '=https' --tlsv1.2 -sSf -o /tmp/rustup-init.sh https://sh.rustup.rs
+      - sh /tmp/rustup-init.sh -y --profile minimal --default-toolchain 1.98.0
+      - $HOME/.cargo/bin/rustup target add aarch64-linux-android armv7-linux-androideabi
+        x86_64-linux-android
+      - $HOME/.cargo/bin/cargo install cargo-ndk --version 4.1.2 --locked
+    ndk: 29.0.14206865
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1

@@ -9,8 +9,9 @@ plugins {
 }
 
 // Cross-compile rust-bridge (which embeds recomplog-core) with cargo-ndk into
-// a jniLibs dir that every variant packages. Needs cargo-ndk on PATH; the
-// Rust toolchain is pinned by rust-toolchain.toml.
+// a jniLibs dir that every variant packages. Needs cargo-ndk on PATH or in
+// $CARGO_HOME/bin (default ~/.cargo/bin); the Rust toolchain is pinned by
+// rust-toolchain.toml.
 val cargoBridgeDir = rootDir.resolve("rust-bridge")
 val cargoCoreDir = rootDir.resolve("core")
 val cargoNdkJniLibsDir = layout.buildDirectory.dir("cargoNdk/jniLibs")
@@ -21,6 +22,20 @@ val cargoNdkBuild by tasks.registering(Exec::class) {
     val outDir = cargoNdkJniLibsDir.get().asFile
     doFirst { outDir.mkdirs() }
     environment("ANDROID_NDK_HOME", android.ndkDirectory.absolutePath)
+    // rustup installs into ~/.cargo/bin, which build servers (F-Droid's
+    // included) do not always put on PATH for the Gradle step.
+    val cargoHome = File(System.getenv("CARGO_HOME") ?: "${System.getProperty("user.home")}/.cargo")
+    environment("PATH", "${cargoHome.resolve("bin").absolutePath}${File.pathSeparator}${System.getenv("PATH")}")
+    // Reproducible builds: panic messages embed source paths, so map the
+    // checkout and the cargo registry to fixed prefixes. Otherwise the .so
+    // files differ by build directory and F-Droid cannot match a signed APK.
+    environment(
+        "CARGO_ENCODED_RUSTFLAGS",
+        listOf(
+            "--remap-path-prefix=${rootDir.absolutePath}=/recomplog-sa",
+            "--remap-path-prefix=${cargoHome.absolutePath}=/cargo",
+        ).joinToString("\u001f"),
+    )
     commandLine(
         "cargo",
         "ndk",
@@ -38,7 +53,8 @@ val cargoNdkBuild by tasks.registering(Exec::class) {
     )
     inputs.dir(cargoBridgeDir.resolve("src"))
     inputs.file(cargoBridgeDir.resolve("Cargo.toml"))
-    inputs.file(cargoBridgeDir.resolve("Cargo.lock"))
+    inputs.file(rootDir.resolve("Cargo.toml"))
+    inputs.file(rootDir.resolve("Cargo.lock"))
     inputs.dir(cargoCoreDir.resolve("src"))
     inputs.dir(cargoCoreDir.resolve("migrations"))
     inputs.dir(cargoCoreDir.resolve("data"))

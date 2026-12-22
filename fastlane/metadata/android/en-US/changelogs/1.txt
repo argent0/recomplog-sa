@@ -1,0 +1,7 @@
+First release.
+
+• Offline logging of meals, scale readings and sleep
+• Daily nutrition and measurement reports
+• USDA FoodData Central reference foods
+• CSV, TSV and text export
+• English and Spanish (Argentina)

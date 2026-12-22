@@ -42,7 +42,8 @@ Checks:
 ```bash
 ./gradlew testDebugUnitTest ktlintCheck lintDebug
 ./gradlew connectedDebugAndroidTest   # needs a device or emulator
-(cd rust-bridge && cargo clippy)
+cargo clippy -p recomplog-android-bridge
+cargo deny check licenses sources bans   # needs cargo-deny
 ```
 
 ## Layout
@@ -52,11 +53,16 @@ Checks:
 | `app/` | Kotlin / Jetpack Compose app (Room drafts, outbox, screens) |
 | `rust-bridge/` | JNI cdylib exposing recomplog-core to Kotlin |
 | `core/` | recomplog-core, as a git submodule |
+| `fastlane/metadata/android/` | Store listing (en-US, es-AR) read by F-Droid |
+| `docs/fdroid/` | Draft fdroiddata recipe |
+| `.github/workflows/ci.yml` | CI: build, unit tests, ktlint, lint, clippy, cargo deny |
 
 ## Releases
 
-Bump `versionCode` and `versionName` in `app/build.gradle.kts`, commit, and
-tag the commit `v<versionName>`.
+Bump `versionCode` and `versionName` in `app/build.gradle.kts`, add
+`fastlane/metadata/android/*/changelogs/<versionCode>.txt`, commit, and tag
+the commit `v<versionName>`. F-Droid picks up new tags on its own. See
+[docs/RELEASING.md](docs/RELEASING.md) for the GitHub APK.
 
 ## Licence
 

@@ -1,0 +1,13 @@
+# Workspace root, so that the core/ path dependency sits inside the workspace.
+# Cargo then hashes its path relative to this directory instead of the
+# absolute checkout path, which keeps the native library reproducible.
+[workspace]
+members = ["rust-bridge"]
+exclude = ["core"]
+resolver = "2"
+
+[profile.release]
+# Smaller, deterministic native library for release APKs.
+codegen-units = 1
+lto = true
+strip = "debuginfo"

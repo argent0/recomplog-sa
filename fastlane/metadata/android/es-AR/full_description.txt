@@ -1,0 +1,19 @@
+<p>Recomplog es un registro offline de lo que comés, tus mediciones de balanza y tu sueño, con informes diarios de nutrición y de medidas corporales.</p>
+
+<p>Cada sesión de registro es un hilo tipo chat. Las comidas, las mediciones y el sueño se cargan desde un compositor, y la app guarda la sesión como un documento de texto plano que un motor integrado verifica y guarda en una base de datos SQLite en el teléfono.</p>
+
+<p><b>Funciones</b></p>
+<ul>
+<li>Compositor de comidas, balanza y sueño con búsqueda de productos y unidades autocompletadas</li>
+<li>Entradas editables, guardadas como texto plano legible</li>
+<li>Alimentos de referencia de USDA FoodData Central incluidos, en inglés y castellano, para crear tus propios productos</li>
+<li>Informes diarios de macronutrientes, extendidos y de micronutrientes</li>
+<li>Tendencias y medianas de las mediciones</li>
+<li>Exportá registros de comidas y de medidas e informes como CSV, TSV o texto, o compartilos</li>
+<li>Inglés y castellano (Argentina)</li>
+</ul>
+
+<p><b>Privacidad</b></p>
+<p>Nada sale de tu dispositivo: la app no tiene permiso de red, ni publicidad ni rastreo. Vos elegís qué exportar o compartir.</p>
+
+<p>Datos de alimentos de referencia: USDA FoodData Central (dominio público, CC0). Códigos y nombres de nutrientes: tagnames de FAO/INFOODS.</p>
