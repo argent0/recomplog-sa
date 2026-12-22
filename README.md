@@ -61,8 +61,8 @@ cargo deny check licenses sources bans   # needs cargo-deny
 
 Bump `versionCode` and `versionName` in `app/build.gradle.kts`, add
 `fastlane/metadata/android/*/changelogs/<versionCode>.txt`, commit, and tag
-the commit `v<versionName>`. F-Droid picks up new tags on its own. See
-[docs/RELEASING.md](docs/RELEASING.md) for the GitHub APK.
+the commit `v<versionName>`. F-Droid picks up new tags on its own. F-Droid builds and
+signs the app; see [docs/RELEASING.md](docs/RELEASING.md).
 
 ## Licence
 

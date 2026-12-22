@@ -45,13 +45,12 @@ Run with fdroidserver 2.4.6's `scanner.scan_source` on a clean clone:
 None expected: no network access, no tracking, no ads, no non-free
 dependencies or assets.
 
-## Reproducible builds / signature
+## Signing
 
-Two clean clones in different directories build byte-identical unsigned
-APKs (see `docs/RELEASING.md`; checked on one machine, so the first real F-Droid build is the true test). Once you publish a signed APK on GitHub,
-you can add `Binaries` and `AllowedAPKSigningKeys` to the recipe so F-Droid
-ships your signature; that has to be decided before the first merge request
-is merged.
+F-Droid signs the app with its own key, so the recipe has no `Binaries` or
+`AllowedAPKSigningKeys`. Two clean clones in different directories still
+build byte-identical unsigned APKs (see `docs/RELEASING.md`; checked on
+one machine).
 
 ## Submitting (needs the public repo and the `v0.1.0` tag first)
 

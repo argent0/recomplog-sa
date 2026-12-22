@@ -21,11 +21,14 @@ in a SQLite database on the device until you export or share it.
 
 ## Install
 
-- **F-Droid** (once the app is accepted): search for *Recomplog*.
-- **This release:** download `recomplog-0.1.0.apk` below.
-  <!-- Keep the line that matches the APK plan chosen in docs/RELEASING.md -->
-  It is signed with the project's release key. SHA-256 of the signing
-  certificate: `TODO`.
+Install Recomplog from **F-Droid** (once the app is accepted) by searching
+for *Recomplog*. F-Droid builds the app from this release's source and
+signs it with its own key.
+
+This release has no APK attached. If an APK is ever published here, it
+will carry a different signature from the F-Droid build, and Android will
+not update one with the other: you would have to uninstall first, which
+deletes the app's data on the device (export what you want to keep first).
 
 Requires Android 8.0 (API 26) or newer, on arm64-v8a, armeabi-v7a or x86_64.
 
